@@ -34,6 +34,7 @@ Some are laughable, some are a little ridiculous, and a few are half-truths that
 
 <img width="1000" height="404" alt="Screenshot 2025-07-11 120122-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/64f21005-17d7-419f-8516-31788a31ff1f" />
 
+
 **Myth 1: It’s Going to Hurt Like Nothing You’ve Ever Felt**
 
 Reality check: This one’s probably spread by people who’ve never actually gotten a septum piercing. It’s a needle through your skin, so of course you’ll feel something.
