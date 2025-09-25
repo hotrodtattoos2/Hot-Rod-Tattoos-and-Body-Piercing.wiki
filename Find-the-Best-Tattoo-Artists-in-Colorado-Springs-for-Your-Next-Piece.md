@@ -14,7 +14,7 @@ Bearded Lady Custom Tattoo Company LLC, located in Colorado Springs, is a reputa
 
 _**[Hot Rod Tattoos and Body Piercing](https://hotrodta2.com/)**_, West Side Tattoo, United Tattoo, Certified Tattoo Studios, Fallen Heroes Tattoo /Art, Timeless Body Art Tattoos, Self Made Tattoo, R U Tattooed, Cold Tattoos, Old North End Tattoo, Royal Hart Ink are the most popular ones in the city. One of the specialities of the artists is colour, neo-traditional, pet portraits, and flowers.
 
-<img width="831" height="832" alt="rs=w_740,cg_true-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/310ef275-fe6c-4467-9425-df1d3483ba41" />
+<img width="600" height="600" alt="rs=w_740,cg_true-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/bb9e97ac-79b9-4a8d-a2e3-5327fdd8dcf3" />
 
 **Especially Noteworthy Portrait Specialists**
 
