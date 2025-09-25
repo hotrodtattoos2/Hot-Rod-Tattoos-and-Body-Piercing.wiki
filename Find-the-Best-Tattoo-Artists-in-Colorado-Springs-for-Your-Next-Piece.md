@@ -1,6 +1,6 @@
 _**The city of Colorado Springs is full of skilled tattoo artists who produce amazing pieces of art in every style. Starting with real-life photos to classic patterns, you will be able to find someone who will do what you desire precisely. The most desirable shops are those that are interested in clean working conditions, good work, and ensuring that clients are satisfied. Need a small piece or a custom large one, these artists can make your dreams of having a tattoo professionally done.**_
 
-<img width="1160" height="1160" alt="rs=w_1160,h_1160" src="https://github.com/user-attachments/assets/25819e0a-0a2a-4a16-9190-5be7f55dd5c1" />
+<img width="600" height="600" alt="rs=w_1160,h_1160" src="https://github.com/user-attachments/assets/0a64217f-9106-4649-8b92-19252d9323eb" />
 
 Colorado Springs is also equipped with excellent tattoo makers who do wonderful pieces of art. The city has a number of talented individuals who are capable of making any design achievable. It is important to find the right artist whether it is your first or you are just adding to your collection. Here, in most of the shops, there are artists in various styles and methods. Getting work done by the _**[Best Tattoo Artists in Colorado Springs](https://hotrodta2.com/tattoo-artists-colorado)**_ means you'll get a tattoo you'll love for years to come.
 
