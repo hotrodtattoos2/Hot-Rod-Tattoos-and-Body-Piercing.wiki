@@ -10,7 +10,7 @@ Excellent parlours ensure the quality of cleanliness and provide high standards 
 
 **Awareness of Tattoo Pricing**
 
-The cost of tattoos will be determined by size, degree of difficulty, place of tattooing and experience of the tattooists. Simple work might start at approximately one hundred dollars, and it was simply composed of simple patterns of small dimensions. Larger pieces of art that require more than a single sitting can break the bank. There is a correlation between the prices of _**[Best tattoo parlor prices](https://hotrodta2.com/)**_ and expertise of the artist, overhead, and quality supplies that are used in the studio regularly.
+The cost of tattoos will be determined by size, degree of difficulty, place of tattooing and experience of the tattooists. Simple work might start at approximately one hundred dollars, and it was simply composed of simple patterns of small dimensions. Larger pieces of art that require more than a single sitting can break the bank. There is a correlation between the prices of _**[Best tattoo parlor prices](https://share.google/Szjsw2nAgvdRCa7KY)**_ and expertise of the artist, overhead, and quality supplies that are used in the studio regularly.
 
 **Choosing Your Tattoo Style**
 
