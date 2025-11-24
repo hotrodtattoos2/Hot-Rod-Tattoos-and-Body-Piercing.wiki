@@ -16,8 +16,8 @@ You should follow these simple steps for finding the best person for your tattoo
 
 * **View Portfolios:** Don't choose a shop based on a name alone. Access the online photo gallery, or portfolio, of each individual artist represented at the shop. This will give you a sense of both the quality and range of their work.
 
-**Book a Consultation:** For any large or complex tattoo, it's always best to book a free consultation. This is a brief meeting wherein you discuss your idea, the artist gives you their thoughts, and you get an idea of the cost. This meeting is paramount to getting comfortable with the artist.
+* **Book a Consultation:** For any large or complex tattoo, it's always best to book a free consultation. This is a brief meeting wherein you discuss your idea, the artist gives you their thoughts, and you get an idea of the cost. This meeting is paramount to getting comfortable with the artist.
 
-**Ask About Experience:** Ask the artist how long they have been tattooing and if they have done many pieces in the style you are asking for. Experience is a sign of reliable, long-lasting work.
+* **Ask About Experience:** Ask the artist how long they have been tattooing and if they have done many pieces in the style you are asking for. Experience is a sign of reliable, long-lasting work.
 
 Whether you're searching for a black tattoo artist Colorado Springs who specializes in intricate black and gray work or one who loves bright color tattoos, ultimately, the most important thing is finding an expert whose craft you can trust. A great tattoo is worth the time it takes to find the right professional.
