@@ -1,4 +1,4 @@
-![rs=w_1968,h_14769](https://github.com/user-attachments/assets/17b719cc-05ee-40fd-83d4-b7cb7db90362)
+<img width="400" height="532" alt="rs=w_1968,h_14769" src="https://github.com/user-attachments/assets/75ac7527-1b81-477a-abff-8ffd2b9e6b4c" />
 
 Excited to get inked? Have you selected the design and pretty sure about it? Well, before that, finding the _**[Best Tattoo Parlor in Colorado Springs](https://hotrodta2.com/tattoo-parlors)**_ is more important!
 
