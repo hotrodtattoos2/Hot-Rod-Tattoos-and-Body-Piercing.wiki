@@ -31,7 +31,7 @@ Every artist has some unique style, be it realism or fine, traditional, pr bold 
 
 Once you've shortlisted a few artists, it's time to visit them and check how clean, professional, and welcoming the parlor is. A well-maintained space ensures safer tattoos, and you will feel comfortable getting the tattoo done.
 
-What Should Be in Your Checklist?
+**What Should Be in Your Checklist?**
 
 •	A thorough consultation process is crucial to have the best results, including design details and aftercare expectations.
 
