@@ -31,10 +31,10 @@ When you are looking for a tattoo parlour in Colorado Springs, you should ask th
 
 Safety is really important. It should never be overlooked. Ask about safety.
 
-•	Autoclave sterilization
-•	Single-use needles
-•	Disposable gloves and equipment
-•	Licensing and certifications
+* Autoclave sterilization
+* Single-use needles
+* Disposable gloves and equipment
+* Licensing and certifications
 
 When you are looking for the tattoo parlours in Colorado Springs, you want to make sure they are clean and follow the rules. The _**[Best Tattoo Parlors in Colorado Springs](https://hotrodta2.com/tattoo-parlors)**_ are the ones that're open about what they do. A good studio is happy to answer your questions about how they keep things clean and safe. If a tattoo shop does not want to talk about this, that is a sign. The best tattoo parlours in Colorado Springs will tell you everything you want to know.
 
@@ -46,10 +46,10 @@ The cost of a tattoo is different depending on how big it's how much detail it h
 
 When you get a tattoo, the aftercare is really important because it affects how your tattoo heals. You should ask for written instructions that cover things like:
 
-•	Cleaning methods
-•	Recommended ointments
-•	Sun exposure
-•	Swimming restrictions
+* Cleaning methods
+* Recommended ointments
+* Sun exposure
+* Swimming restrictions
 
 So you want to know about taking care of your tattoo. Professional studios will tell you how to keep your tattoo safe and make sure it heals well and looks great. They will explain how to protect your investment and ensure your tattoo heals with lots of colour and vibrancy. Your tattoo is something you will have for a time, so it is a good idea to listen to what the professional studios have to say about taking care of it.
 
