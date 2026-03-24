@@ -8,7 +8,7 @@ Well, getting inked is surely an exciting journey. The right _**[Tattoo Artist i
 
 First things first, before you start looking for a tattoo artist, you need to find your style. The internet is loaded with tattoo ideas. Choose one from them, or you can draw a special design for yourself.
 
-Thankfully, many artist shares their flash on Instagram, so you can take some inspiration from them as well. Well, if you want a custom design, a unique piece, a premium _**[Tattoo Place in Colorado Springs](https://hotrodta2.com/)**_ can make all the difference.
+Thankfully, many artist shares their flash on Instagram, so you can take some inspiration from them as well. Well, if you want a custom design, a unique piece, a premium _**[Tattoo Place in Colorado Springs](https://www.google.com/search?q=Hot+Rod+Tattoos+and+Body+Piercing&ludocid=18316116114927180635&lpsid=CIHM0ogKEIrh4Luz5aPiaQ&source=sh/x/loc/post/m1/1&lsig=AB86z5UqnNS6soULNTi1OU5queHI&shndl=-1&kgs=53920befd43a743b&shem=shrtsdl&utm_source=shrtsdl,sh/x/loc/post/m1/1&sei=PHXCafGwKeyfnesPg-2TiAw)**_ can make all the difference.
 
 **Match The Style**
 
