@@ -21,7 +21,7 @@ It is disrespectful to the original artist who created a unique design, and you 
 
 It is better to avoid any intricate design as it may not turn out well on certain parts of your body. Based on the size and placement of the tattoo, you should choose a design that works best. You can discuss all these factors with your artist.
 
-Undervalues The Skill
+**Undervalues The Skill**
 
 A professional _**[Tattoo Artist](https://hotrodta2.com/tattoo-artists-colorado)**_ understands their worth, and they charge accordingly. Hence, you should avoid choosing an artist based on the price.
 
