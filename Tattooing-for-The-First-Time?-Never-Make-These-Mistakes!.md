@@ -5,9 +5,9 @@ So, for many, getting a tattoo can be scary, because it’s a life-changing choi
 
 This article helps you guide you in the right direction for _**[Tattoos and Piercings in Colorado Springs](https://hotrodta2.com/tattoo-and-piercing-shops)**_ so that you don’t make any mistakes while you choose the right tattoo artist.
 
-Don’t Skip the Consultation
+**Don’t Skip the Consultation**
 
-No Consultation
+**No Consultation**
 
 A proper consultation is very crucial to understand your expectations and how they can be delivered. It involves discussing the design, size, placement, and other potential factors involving the tattooing process.
 
