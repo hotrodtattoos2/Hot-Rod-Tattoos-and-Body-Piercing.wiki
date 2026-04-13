@@ -13,7 +13,7 @@ Nowadays, a lot of artist shares the flash on Instagram. You can wait for the fl
 
 The most important thing after choosing an artist is the design. You need to decide on the style you are planning to have. Get some ideas from the internet and fine art tattoo shops to figure out the style. Use the hashtags on Instagram to get some real ideas, #tattoodesigns, #realismtattoo – it can direct you to a label of style you want.
 
-Ideally, most artist suggests the style they have worked in. On the other hand, many artists work in various styles; you should always look for experienced artists. In case you request a design that the artist hasn’t work, it may not be the best version. _**[Call Now](tel:7193922271)**_ to verify which artists are available for your preferred style.
+Ideally, most artist suggests the style they have worked in. On the other hand, many artists work in various styles; you should always look for experienced artists. In case you request a design that the artist hasn’t work, it may not be the best version. **Call Now**(7193922271) to verify which artists are available for your preferred style.
 
 For example, if you are looking for a highly detailed portrait, look for an artist who has potential skill in that style.
 
