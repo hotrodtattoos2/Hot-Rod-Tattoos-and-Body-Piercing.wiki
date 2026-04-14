@@ -21,7 +21,7 @@ In addition to checking their social media pages to find their work, you should 
 
 **Third Priority: Communication and Comfort**
 
-Cleanliness of the artist is a crucial factor; hence, you'd better not overlook it. If you are planning to go for a custom decision, you should choose a tattoo shop where you feel free to express your ideas. During the early consultation, pay close attention to how they communicate and listen to your ideas, make sure your vision accurately translates into the perfect tattoo. **Call Now**(tel:7193922271) to schedule your initial design consultation.
+Cleanliness of the artist is a crucial factor; hence, you'd better not overlook it. If you are planning to go for a custom decision, you should choose a tattoo shop where you feel free to express your ideas. During the early consultation, pay close attention to how they communicate and listen to your ideas, make sure your vision accurately translates into the perfect tattoo. **Call Now**(7193922271) to schedule your initial design consultation.
 
 Always trust your gut feeling in case something feels off, or if you don’t feel the connection with the artist. You are always free to walk away and explore better options.
 
