@@ -24,7 +24,7 @@ When you spend days just to find a design, you get overwhelmed by the choices. I
 
 **Pressuring Yourself**
 
-In most cases, most people who are getting their first tattoo put too much responsibility on the tattoo! They feel they can summarize their entire being in one little symbol! You should remember that the first tattoo is just one moment in your life, it is not your entire life. Ideally, for the first tattoo, it's better to avoid color and try something small and delicate! _**[Call Now](tel:7193922271)**_ to discuss placement and size options for your first piece.
+In most cases, most people who are getting their first tattoo put too much responsibility on the tattoo! They feel they can summarize their entire being in one little symbol! You should remember that the first tattoo is just one moment in your life, it is not your entire life. Ideally, for the first tattoo, it's better to avoid color and try something small and delicate! _**Call Now**_(+17193922271) to discuss placement and size options for your first piece.
 
 **No Prepping the Skin**
 
