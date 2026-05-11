@@ -87,7 +87,7 @@ Key aftercare practices include:
 * Refraining from picking or scratching the area
 * Following all instructions provided by the artist
 
-Proper care not only enhances the appearance of the tattoo but also prevents complications. _**[Call Now](tel:7193922271)**_ if you have any questions about the healing process.
+Proper care not only enhances the appearance of the tattoo but also prevents complications. _**[Call Now]**_(+17193922271) if you have any questions about the healing process.
 
 **The Long-Term Value of Choosing the Right Artist**
 
