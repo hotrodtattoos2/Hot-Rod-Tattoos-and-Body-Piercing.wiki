@@ -16,7 +16,7 @@ You also get advice before and after you get your piercing. They tell you how to
 
 **They Have Jewelry**
 
-A pro piercing studio has a lot of good jewellery that is safe and lasts a long time. You can get jewelry made from titanium, steel or gold. This means you can get something that will not hurt your skin. _**Call Now**-(+1 719-392-2271) to ask about our current selection of high-grade titanium and gold options.
+A pro piercing studio has a lot of good jewellery that is safe and lasts a long time. You can get jewelry made from titanium, steel or gold. This means you can get something that will not hurt your skin. _**Call Now**_-(+1 719-392-2271) to ask about our current selection of high-grade titanium and gold options.
 
 Good jewelry makes your piercing look better. Helps it heal. A pro piercer can help you pick the jewelry for your piercing.
 
