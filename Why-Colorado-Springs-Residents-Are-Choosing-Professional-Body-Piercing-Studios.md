@@ -1,4 +1,4 @@
-<img width="1254" height="1254" alt="545874874" src="https://github.com/user-attachments/assets/5094ace8-f4ba-448a-bb3b-36cdd4f575d2" />
+<img width="600" height="600" alt="545874874eg" src="https://github.com/user-attachments/assets/53a6bed7-af08-4755-901f-aff4c7885608" />
 
 Body piercing is more than something you do to look cool. For a lot of people, it is a way to show who they are and what they like. As more people want to get piercings that are safe and look good, they are going to a trusted _**[Piercing Shop Colorado Springs](https://hotrodta2.com/piercing-colorado-springs)**_ to get it done right.
 
