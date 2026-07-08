@@ -1,4 +1,4 @@
-_**Hot Rod Tattoos and Body Piercings offers top-quality custom tattoos and safe piercings at 2344 South Academy Boulevard in Colorado Springs. Known for skilled black and grey portrait tattoo artists and a welcoming environment with a minor piercings policy for ages 13+, we deliver exceptional results you’ll love. Call 719-392-2271 to book your appointment today. **_
+_**Hot Rod Tattoos and Body Piercings offers top-quality custom tattoos and safe piercings at 2344 South Academy Boulevard in Colorado Springs. Known for skilled black and grey portrait tattoo artists and a welcoming environment with a minor piercings policy for ages 13+, we deliver exceptional results you’ll love. Call 719-392-2271 to book your appointment today.**_
 
 <img width="921" height="1152" alt="image47893" src="https://github.com/user-attachments/assets/01e9c4fb-6707-4a5d-9aab-223d76a75cd6" />
 
