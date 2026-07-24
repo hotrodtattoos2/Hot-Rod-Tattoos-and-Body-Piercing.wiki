@@ -8,7 +8,7 @@ Our team understands that getting inked or pierced is personal. That’s why we 
 
 **What Makes a Great Tattoo Studio in Colorado Springs?**
 
-Colorado Springs is a lively city with a mix of military members, families, artists, and outdoor lovers. Your tattoo should be meaningful, professionally done, and created in a friendly and comfortable environment. At _**[Hot Rod Tattoos and Body Piercings](https://hotrodta2.com/)**_, we are the best in traditional Tattoo styles while also offering many modern techniques to match your personal style.
+Colorado Springs is a lively city with a mix of military members, families, artists, and outdoor lovers. Your tattoo should be meaningful, professionally done, and created in a friendly and comfortable environment. At _**[Hot Rod Tattoos and Body Piercings](https://www.google.com/search?q=Hot+Rod+Tattoos+and+Body+Piercing&ludocid=18316116114927180635&lpsid=CIHM0ogKEOikz5nJ0_TqtAE&source=sh/x/loc/post/m1/1&lsig=AB86z5UqnNS6soULNTi1OU5queHI&shem=epsd1,rimspwouoe&shndl=-1&kgs=84375effec40521d&utm_source=epsd1,rimspwouoe,sh/x/loc/post/m1/1)**_, we are the best in traditional Tattoo styles while also offering many modern techniques to match your personal style.
 
 We believe great tattoos start with great conversations. Our artists take time to understand your ideas, lifestyle, and vision. This collaborative approach helps create artwork you’ll love for decades.
 
