@@ -1,4 +1,4 @@
-<img width="1086" height="1448" alt="image154" src="https://github.com/user-attachments/assets/045368d7-0777-4b93-b729-5f1bf7805850" />
+<img width="300" height="399" alt="image154" src="https://github.com/user-attachments/assets/604b81b4-ee72-4a73-bb48-12ab5b44d7e0" />
 
 Getting a tattoo is a personal thing, so it really matters that you pick the right artist and studio. Whether you are getting your first tattoo or adding another one to your collection, finding the **[Best Tattoo Parlors in Colorado Springs](https://hotrodta2.com/tattoo-parlors)** is not just about looking at pretty designs and low prices. You need to think about the artist's skills, how clean their portfolio is, how well they communicate and what people think of them before you make a decision.
 
