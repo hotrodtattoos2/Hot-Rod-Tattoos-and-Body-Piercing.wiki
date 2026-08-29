@@ -34,7 +34,7 @@ Picking the best tattoo shops in Colorado Springs comes down to more than just b
 
 **Styles and Specialties: Finding Your Perfect Match**
 
-The **[Premier Tattoo Shop in Colorado Springs](https://hotrodta2.com/)** may specialize in styles like:
+The **[Premier Tattoo Shop in Colorado Springs](https://share.google/vaAjlY57GX19tnbNV)** may specialize in styles like:
 
 * **Realism:** Hyper-detailed portraits or nature scenes
 * **Traditional:** Bold outlines and vibrant colors for a timeless look
