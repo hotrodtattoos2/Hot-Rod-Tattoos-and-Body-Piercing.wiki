@@ -47,7 +47,7 @@ Before you commit to a piercing, run through these steps:
 
 **Comparison Table: Piercing Studios in Colorado Springs**
 
-<img width="1093" height="408" alt="Screenshot 2026-09-23 125617" src="https://github.com/user-attachments/assets/b02cc845-5fc4-4fd5-99c7-8615bb41f80c" />
+<img width="800" height="298" alt="Screenshot 2026-09-23 125617" src="https://github.com/user-attachments/assets/c8270b3a-c1a4-4cc5-85fc-56087771e6f2" />
 
 **Trends and Insights: Piercings in 2024**
 
