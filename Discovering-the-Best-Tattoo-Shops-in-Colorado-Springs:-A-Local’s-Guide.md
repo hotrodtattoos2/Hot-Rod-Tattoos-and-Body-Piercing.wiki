@@ -31,10 +31,10 @@ The table below highlights the qualities that help certain shops earn the title 
 
 Choosing the right place is about more than finding the nearest shop or the flashiest Instagram page. Here’s a quick checklist:
 
-1. Schedule a Consultation: See if you vibe with the artist and feel comfortable in the studio.
-2. License: Check the shop’s license and artist certifications.
-3. Review Previous Work: Look for healed tattoo photos, not just fresh ink.
-4. Ask About Aftercare: Reputable shops provide clear, written aftercare instructions.
+1. **Schedule a Consultation:** See if you vibe with the artist and feel comfortable in the studio.
+2. **License:** Check the shop’s license and artist certifications.
+3. **Review Previous Work:** Look for healed tattoo photos, not just fresh ink.
+4. **Ask About Aftercare:** Reputable shops provide clear, written aftercare instructions.
 
 **Safety and Hygiene: Non-Negotiables**
 
