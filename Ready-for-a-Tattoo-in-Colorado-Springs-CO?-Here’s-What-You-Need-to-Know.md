@@ -1,6 +1,6 @@
 _**Getting a tattoo in Colorado Springs CO is a unique experience thanks to skilled artists, diverse styles, and a strong focus on safety. Choosing the right studio, understanding costs, and following aftercare advice will ensure you enjoy your new ink for years to come.**_
 
-<img width="1254" height="1254" alt="imgi45348s" src="https://github.com/user-attachments/assets/3fbb06be-e13a-4d51-b63a-ffb3c0eea059" />
+<img width="600" height="600" alt="imgi45348s" src="https://github.com/user-attachments/assets/d6f0cf23-710c-4eb9-b391-0e6768fbae1b" />
 
 Have you ever wondered what sets a truly great tattoo experience apart from the rest? In tattoo Colorado Springs CO, artistry, safety, and atmosphere all make a huge difference. With a surge in popularity, finding reputable **[Tattoo Parlors Studios Colorado](https://hotrodta2.com/tattoo-parlors)** has become easier, yet the sheer number of choices can feel overwhelming.
 
@@ -25,6 +25,7 @@ Here’s what makes the area stand out:
 
 Curious which styles dominate the scene? Take a look at this quick breakdown:
 
+<img width="800" height="247" alt="Screenshot 2026-11-19 122707" src="https://github.com/user-attachments/assets/9c61b662-495c-4646-9989-55de83082212" />
 
 Local artists frequently blend these genres, creating one-of-a-kind designs unique to each client.
 
